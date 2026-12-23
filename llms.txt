@@ -1,0 +1,26 @@
+# ATOM
+
+> ATOM is an electronic music series in Taipei, Taiwan, running for three years with 18 editions so far. Its sound has moved from tech house and techno to hard bounce and tech trance.
+
+## Next event: ATOM Vol.18 BLACKOUT
+- Date: Saturday 26 December 2026, 22:00–03:00 (Taipei time)
+- City: Taipei, Taiwan (exact location is given in the ticket form)
+- Music: hypnotic techno
+- Dress code: all black
+- Tickets: presale NT$500 until 25 Dec 2026 23:59; group of five NT$2,000; door NT$600. Ticket form: https://www.surveycake.com/s/kQylm
+- Also listed on Resident Advisor: https://ra.co/events/2615202
+
+## Lineup
+- 22:00–23:30 MOSQUITO: Hypnotic / Raw Techno / Hard Groove
+- 23:30–00:30 MIGO LEE: Techno / Acid / Electro
+- 00:30–01:30 ANGELA BU: House / Tech House / Techno
+- 01:30–02:30 HER: Hypnotic Techno / Industrial
+
+## Pages
+- [English](https://atomtaipei.github.io/): event page in English ([markdown](https://atomtaipei.github.io/index.md))
+- [中文](https://atomtaipei.github.io/zh/): event page in Traditional Chinese ([markdown](https://atomtaipei.github.io/zh/index.md))
+- [Calendar file](https://atomtaipei.github.io/atom-vol18.ics): ATOM Vol.18 BLACKOUT as an .ics event
+
+## Contact
+- Instagram: https://www.instagram.com/atom_techmusic/
+- Threads: https://www.threads.net/@atom_techmusic

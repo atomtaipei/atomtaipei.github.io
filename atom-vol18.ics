@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ATOM//Vol.18//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:atom-vol18-blackout@atomtaipei.github.io
+DTSTAMP:20261223T000000Z
+DTSTART:20261226T140000Z
+DTEND:20261226T190000Z
+SUMMARY:ATOM Vol.18 BLACKOUT
+LOCATION:Taipei
+DESCRIPTION:Hypnotic techno. Mosquito\, Migo Lee\, Angela Bu\, HER. Presale NT$500 until 25 Dec 23:59. Tickets: https://www.surveycake.com/s/kQylm
+URL:https://atomtaipei.github.io/
+END:VEVENT
+END:VCALENDAR
