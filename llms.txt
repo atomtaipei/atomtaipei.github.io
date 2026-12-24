@@ -17,8 +17,10 @@
 - 01:30–02:30 HER: Hypnotic Techno / Industrial
 
 ## Pages
-- [English](https://atomtaipei.github.io/): event page in English ([markdown](https://atomtaipei.github.io/index.md))
-- [中文](https://atomtaipei.github.io/zh/): event page in Traditional Chinese ([markdown](https://atomtaipei.github.io/zh/index.md))
+- [English](https://atomtaipei.github.io/): ATOM home in English ([markdown](https://atomtaipei.github.io/index.md))
+- [中文](https://atomtaipei.github.io/zh/): ATOM home in Traditional Chinese ([markdown](https://atomtaipei.github.io/zh/index.md))
+- [Vol.18 BLACKOUT](https://atomtaipei.github.io/vol18/): the event's own page in English
+- [Vol.18 BLACKOUT 中文](https://atomtaipei.github.io/zh/vol18/): the event's own page in Traditional Chinese
 - [Calendar file](https://atomtaipei.github.io/atom-vol18.ics): ATOM Vol.18 BLACKOUT as an .ics event
 
 ## Contact

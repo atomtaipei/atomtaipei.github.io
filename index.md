@@ -2,7 +2,7 @@
 title: ATOM Vol.18 BLACKOUT | 26 Dec 2026 Techno Event in Taipei
 description: ATOM Vol.18 BLACKOUT, Saturday 26 December 2026, 22:00–03:00, Taipei. A night of hypnotic techno with Mosquito, Migo Lee, Angela Bu and HER. Presal...
 url: https://atomtaipei.github.io/
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 # ATOM Vol.18 BLACKOUT
