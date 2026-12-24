@@ -7,7 +7,7 @@ last_updated: 2026-12-24
 
 # ATOM Vol.18 BLACKOUT
 
-ATOM Vol.18 BLACKOUT is a hypnotic techno event in Taipei on Saturday 26 December 2026, from 10 pm to 3 am, with DJs Mosquito, Migo Lee, Angela Bu and HER. Presale tickets are NT$500 until 25 December, 23:59.
+ATOM Vol.18 BLACKOUT is a hypnotic techno event in Taipei on Saturday 26 December 2026, from 10 pm to 3 am, with DJs Mosquito, Migo Lee, Angela Bu and HER. Presale tickets are NT$500 until 25 December, 23:59; door tickets are NT$600.
 
 Once the lights go out, only the sound is left.
 
@@ -21,7 +21,7 @@ Once the lights go out, only the sound is left.
 | Music | Hypnotic techno |
 | Dress code | All black |
 | Presale | NT$500, until Fri 25 Dec, 23:59 |
-| Group of 5 | NT$2,000 |
+| Group of 5 | NT$2,000, until Fri 25 Dec, 23:59 |
 | Door | NT$600 |
 
 Get tickets: https://www.surveycake.com/s/kQylm
