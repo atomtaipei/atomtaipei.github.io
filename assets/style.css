@@ -347,7 +347,7 @@ html.presale-over .lu-intro .tk-door b { color: var(--fg); }
   .js .lu-panel { max-height: 92vh; max-height: 92dvh; }
   .js .lu-ctl { margin-bottom: 10px; padding-bottom: 8px; }
   .dj-fig { margin: 0 -20px 14px; background: #0d0d0d; }
-  .dj-pic { width: auto; max-width: 100%; max-height: calc(92vh - 150px); max-height: calc(92dvh - 150px); margin: 0 auto; }
+  .dj-pic { width: min(100%, calc((92vh - 150px) * .8)); width: min(100%, calc((92dvh - 150px) * .8)); max-width: 100%; max-height: calc(92vh - 150px); max-height: calc(92dvh - 150px); margin: 0 auto; }
   .lu .bio .dj-hd h3 { font-size: 30px; }
 }
 
