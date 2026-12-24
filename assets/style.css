@@ -135,3 +135,183 @@ a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 .faq dt { font-weight: 800; font-size: 19px; margin: 22px 0 6px; }
 .faq dt:first-child { margin-top: 0; }
 .faq dd { margin: 0; color: var(--muted); max-width: 42em; }
+
+/* media */
+.dj-img { display: block; width: 220px; height: auto; }
+.ev-lineup { margin: 0; padding: 0 56px 48px; }
+.ev-lineup img { display: block; width: 100%; max-width: 560px; height: auto; }
+.arch-h { color: var(--red-hi); font-weight: 400; font-size: 14px; letter-spacing: .2em; margin: 28px 0 12px; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
+.gallery img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; }
+@media (max-width: 760px) {
+  .dj-img { width: 320px; max-width: 100%; margin-top: 10px; }
+  .ev-lineup { padding: 0 20px 32px; }
+  .gallery { grid-template-columns: 1fr 1fr; }
+}
+
+/* LINEUP spotlight: lineup image, tap a DJ to dim the others and show their profile.
+   Without JavaScript every profile is listed, so readers and AI agents see all four. */
+.lu { display: grid; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); gap: 48px; padding: 48px 56px 64px; align-items: start; }
+.lu-left { position: sticky; top: 24px; }
+.lu-stage { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #000; --x: 50%; }
+.lu-stage > img { width: 100%; height: 100%; }
+.lu-hits { position: absolute; left: 0; right: 0; top: 18%; height: 63%; display: grid; grid-template-columns: repeat(4, 1fr); }
+.lu-hit { display: block; background: none; border: 0; padding: 0; cursor: pointer; }
+.lu-hit:hover { background: linear-gradient(transparent, rgba(179,22,26,.14)); }
+.lu-hit:focus-visible { outline: 2px solid var(--red-hi); outline-offset: -4px; }
+.lu-shade { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .5s ease;
+  background: radial-gradient(ellipse 17% 40% at var(--x) 44%, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 50%, rgba(0,0,0,.82) 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 12%, #000 21%, #000 62%, transparent 71%);
+  mask-image: linear-gradient(to bottom, transparent 12%, #000 21%, #000 62%, transparent 71%); }
+.lu-sweep { position: absolute; left: calc(var(--x) - 15%); width: 30%; top: -40%; height: 40%; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(255,255,255,.42) 0%, rgba(255,255,255,.12) 45%, rgba(255,255,255,0) 72%); mix-blend-mode: screen; }
+.lu-stage.sel .lu-shade { opacity: 1; }
+.lu-sweep.go { animation: lu-sweep .8s ease-out both; }
+@keyframes lu-sweep { 0% { opacity: 1; transform: translateY(0); } 85% { opacity: 1; } 100% { opacity: 0; transform: translateY(330%); } }
+.lu-names { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+.lu-nm { background: none; border: 0; border-right: 1px solid var(--line); color: var(--fg); font: inherit; cursor: pointer; text-align: center; padding: 10px 4px; min-height: 60px; display: grid; gap: 2px; align-content: center; }
+.lu-nm:last-child { border-right: 0; }
+.lu-nm b { font-family: var(--display); font-weight: 900; font-size: 15px; line-height: 1.1; }
+.lu-nm .mono { font-size: 11px; color: var(--muted); letter-spacing: .02em; }
+.lu-nm[aria-expanded="true"] { background: var(--red); }
+.lu-nm[aria-expanded="true"] .mono { color: var(--fg); }
+.lu-nm:focus-visible, .lu-ctl button:focus-visible { outline: 2px solid var(--red-hi); outline-offset: 2px; }
+.lu-hint { color: var(--muted); font-size: 13px; letter-spacing: .06em; margin: 14px 0 0; }
+.lu-x-i { display: none; }
+.lu .bio { display: block; padding: 0; border-top: 0; scroll-margin-top: 80px; }
+.lu .bio + .bio { margin-top: 40px; }
+.lu .bio .dj-time { padding: 0 0 6px; }
+.lu .bio h3 { font-size: clamp(44px, 5.4vw, 80px); }
+.lu-ctl { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.lu-ctl button { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 44px; line-height: 1; padding: 0;
+  background: none; color: var(--fg); border: 1px solid var(--line); font-family: var(--mono); font-size: 16px; cursor: pointer; }
+.lu-ctl button[data-go="0"] { width: auto; padding: 0 18px; font-family: var(--sans); font-size: 14px; }
+.lu-ctl button:hover { border-color: var(--red-hi); }
+/* no JavaScript: plain list of all four */
+html:not(.js) .lu-hits, html:not(.js) .lu-names, html:not(.js) .lu-hint, html:not(.js) .lu-ctl, html:not(.js) .lu-shade, html:not(.js) .lu-sweep { display: none; }
+.js .lu .bio { display: none; }
+.js .lu .bio.on { display: block; animation: lu-in .55s ease both .1s; }
+@keyframes lu-in { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
+/* phone first: the profile slides up from the bottom, the lineup stays in view above it */
+@media (max-width: 860px) {
+  .lu { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 20px 20px 48px; }
+  .lu-left { position: static; scroll-margin-top: 64px; }
+  .lu .bio h3 { font-size: 44px; }
+  .lu-nm b { font-size: 12px; }
+  .lu-nm .mono { font-size: 10px; }
+  .js .lu-panel { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: flex; flex-direction: column;
+    max-height: 52vh; max-height: 52dvh; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+    background: #0d0d0d; border-top: 1px solid #3a3a3a; border-radius: 16px 16px 0 0; box-shadow: 0 -18px 40px rgba(0,0,0,.6);
+    padding: 0 20px 24px; padding: 0 20px calc(24px + env(safe-area-inset-bottom));
+    transform: translateY(105%); visibility: hidden; transition: transform .38s cubic-bezier(.2,.8,.2,1), visibility 0s linear .38s; }
+  .js .lu.open .lu-panel { transform: none; visibility: visible; transition: transform .38s cubic-bezier(.2,.8,.2,1), visibility 0s; }
+  .js .lu-ctl { order: -1; position: sticky; top: 0; z-index: 1; margin: 0 -20px 14px; padding: 18px 20px 10px; background: #0d0d0d; justify-content: flex-start; }
+  .js .lu-ctl::before { content: ""; position: absolute; top: 7px; left: 50%; width: 40px; height: 4px; margin-left: -20px; border-radius: 2px; background: #444; }
+  .js .lu-ctl button[data-go="0"] { margin-left: auto; width: 44px; padding: 0; font-size: 22px; font-family: var(--sans); }
+  .js .lu-x-w { display: none; }
+  .js .lu-x-i { display: inline; }
+  .js .lu .bio { scroll-margin-top: 0; }
+  .js .lu .bio.on { animation: none; }
+  .js .lu .bio p { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lu-shade, .js .lu-panel, .js .lu.open .lu-panel { transition: none; }
+  .lu-sweep.go, .js .lu .bio.on { animation: none; }
+}
+.lu-ctl[hidden] { display: none; }
+.lu.open .lu-hint { visibility: hidden; }
+
+/* ===== phone first (90% of visitors): lineup on the first screen, buy bar fixed at the bottom ===== */
+.hero-meta { color: var(--muted); font-size: 14px; margin: 0; padding: 18px 56px 0; }
+.hero .band-open { height: 160px; }
+.hero .band-open .w { font-size: 112px; line-height: 160px; }
+.hero .lu { grid-template-columns: minmax(0, 460px) minmax(0, 1fr); padding-top: 24px; }
+.lu-intro .tag { font-size: 26px; line-height: 1.45; margin: 0 0 14px; }
+.lu-intro .small { margin: 0; }
+.lu-intro .cta { margin: 18px 0 0; }
+.lu.open .lu-intro { display: none; }
+html:not(.js) .lu-intro { display: none; }
+.m-only { display: none; }
+.panel-2 { grid-template-columns: 1.15fr 1fr; }
+.buybar { display: none; }
+
+/* Vol.13 photos: three across on a computer, swipe on a phone */
+.gal { outline: none; }
+.gal-track { list-style: none; margin: 0 0 14px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.gal-track img { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; background: #0d0d0d; }
+.gal-count { display: none; }
+.gal:focus-visible { outline: 2px solid var(--red-hi); outline-offset: 4px; }
+
+@media (max-width: 860px) {
+  .m-only { display: block; }
+  .hero-meta { padding: 0 16px 14px; font-size: 12px; letter-spacing: .04em; }
+  .hero .band-open { height: auto; padding: 16px 16px 6px; text-align: left; border-bottom: 0; }
+  .hero .band-open .w { font-size: 38px; line-height: 1; white-space: nowrap; letter-spacing: -.035em; }
+  .lu { padding: 0 0 8px; gap: 0; }
+  .lu-left { scroll-margin-top: 56px; }
+  .lu-names { border-bottom: 1px solid var(--line); }
+  .lu-nm { min-height: 56px; padding: 8px 2px; }
+  .lu-hint { padding: 0 16px; margin: 12px 0 4px; font-size: 12px; }
+  .lu-intro { display: none; }
+  .js .lu-panel { padding-left: 20px; padding-right: 20px; }
+  .panel-2 { grid-template-columns: 1fr; }
+  .hero-text { padding-top: 28px; }
+
+  /* buy bar: price + button, always one thumb away; hides while a profile sheet is open */
+  .buybar { display: flex; align-items: center; gap: 12px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 25;
+    padding: 10px 16px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: rgba(0,0,0,.94);
+    border-top: 1px solid #3a3a3a; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    transition: transform .3s ease, visibility 0s; }
+  .buybar-p { flex: 1 1 auto; min-width: 0; margin: 0; display: grid; line-height: 1.3; }
+  .buybar-p b { font-size: 15px; font-weight: 800; }
+  .buybar-p span { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: .02em; }
+  .buybar .btn { flex: 0 0 auto; padding: 13px 16px; font-size: 14px; letter-spacing: .08em; white-space: nowrap; }
+  html.lu-on .buybar { transform: translateY(110%); visibility: hidden; transition: transform .3s ease, visibility 0s linear .3s; }
+  body { padding-bottom: 72px; padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  footer { padding-bottom: 28px; }
+}
+@media (max-width: 760px) {
+  /* swipe: one big photo at a time, the next one peeks in from the right */
+  .gal { margin: 0 -20px; }
+  .gal-track { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 0 20px; scroll-padding: 0 20px; margin-bottom: 12px; }
+  .gal-track::-webkit-scrollbar { display: none; }
+  .gal-track li { flex: 0 0 84%; scroll-snap-align: start; }
+  .gal-track li:last-child { margin-right: 20px; }
+  .gal-count { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; font-size: 12px; color: var(--muted); }
+  .gal-i { color: var(--fg); }
+  .gal-dots { display: inline-flex; gap: 6px; }
+  .gal-dots i { width: 6px; height: 6px; border-radius: 50%; background: #444; }
+  .gal-dots i.on { background: var(--red-hi); width: 18px; border-radius: 3px; }
+  .gal-hint { margin-left: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .buybar, html.lu-on .buybar { transition: none; } }
+
+/* round 5: first-screen image never blank, profile photos in the panel, tighter phone first screen */
+.lu-stage { background: #000 url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkQCw4Xp3ApdrYB28GrxgkFk0e+IbZOgb5m49PSrLSYuN22JZVXYFYgKxxjjHQ/Wi47GOAcdB9aK3YUb7Eg8uESxPndwDj0NFAWMloizb9yc8/fFOlHmSn7mSc/fGKrHH40cUWHzFoSv5XVcHn74z+VFVOO3FFArn/2Q==") center / 100% 100% no-repeat; }
+.nw { white-space: nowrap; }
+.lu .bio .dj-head { display: flex; gap: 22px; align-items: flex-end; margin-bottom: 18px; }
+.dj-pic { flex: 0 0 auto; display: block; width: 176px; height: 220px; background: #0d0d0d; }
+.dj-hd { min-width: 0; }
+.lu .bio .dj-hd h3 { font-size: clamp(40px, 4.4vw, 64px); }
+.lu .bio .dj-genre { margin-bottom: 0; }
+@media (max-width: 860px) {
+  .hero .band-open { padding: 12px 16px 4px; }
+  .hero-meta { padding-bottom: 10px; }
+  .lu-nm { min-height: 48px; padding: 6px 2px; }
+  .lu-hint { margin: 8px 0 0; line-height: 18px; color: #bdbdbd; }
+  .buybar { padding: 8px 16px; padding: 8px 16px calc(8px + env(safe-area-inset-bottom)); }
+  .buybar .btn { padding: 11px 16px; }
+  body { padding-bottom: 64px; padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  .lu .bio .dj-head { gap: 14px; margin-bottom: 12px; }
+  .dj-pic { width: 104px; height: 130px; }
+  .lu .bio .dj-hd h3 { font-size: 34px; }
+  .lu .bio .dj-genre { font-size: 11px; margin-top: 6px; }
+}
+@media (max-width: 860px) { .hero .lu { padding-top: 0; } }
+@media (max-width: 860px) {
+  .top { padding-top: 9px; padding-bottom: 9px; }
+  .hero .band-open { padding-top: 8px; }
+  .hero-meta { padding-bottom: 6px; }
+}
+.dj-hd { flex: 1 1 auto; }
