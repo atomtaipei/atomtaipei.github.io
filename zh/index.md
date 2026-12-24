@@ -1,13 +1,13 @@
 ---
 title: ATOM 台北電音活動｜Vol.18 BLACKOUT 12.26
-description: ATOM Vol.18 BLACKOUT，2026 年 12 月 26 日（六）22:00–03:00 在台北。Hypnotic techno event，DJ：Mosquito、Migo Lee、Angela Bu、HER。預售 NT$500 到 12/25 23:59。
+description: ATOM Vol.18 BLACKOUT，2026 年 12 月 26 日（六）22:00–03:00 在台北。Hypnotic techno event，DJ：Mosquito、Migo Lee、Angela Bu、HER。預售 NT$500 到 12/25 23:59，現場 NT$600。
 url: https://atomtaipei.github.io/zh/
 last_updated: 2026-12-24
 ---
 
 # ATOM Vol.18 BLACKOUT
 
-ATOM Vol.18 BLACKOUT 是 2026 年 12 月 26 日（六）晚上 10 點到凌晨 3 點在台北舉辦的 hypnotic techno event，DJ 有 Mosquito、Migo Lee、Angela Bu、HER。預售票 NT$500，賣到 12 月 25 日 23:59。
+ATOM Vol.18 BLACKOUT 是 2026 年 12 月 26 日（六）晚上 10 點到凌晨 3 點在台北舉辦的 hypnotic techno event，DJ 有 Mosquito、Migo Lee、Angela Bu、HER。預售票 NT$500 賣到 12 月 25 日 23:59，現場票 NT$600。
 
 燈全部熄掉之後，只剩下聲音。
 
@@ -21,7 +21,7 @@ ATOM Vol.18 BLACKOUT 是 2026 年 12 月 26 日（六）晚上 10 點到凌晨 3
 | 音樂 | Hypnotic Techno |
 | Dress code | ALL BLACK 全黑 |
 | 預售票 | NT$500，賣到 12/25（五）23:59 |
-| 5 人團票 | NT$2,000 |
+| 5 人團票 | NT$2,000，跟預售一樣賣到 12/25（五）23:59 |
 | 現場票 | NT$600 |
 
 立即購票: https://www.surveycake.com/s/kQylm
