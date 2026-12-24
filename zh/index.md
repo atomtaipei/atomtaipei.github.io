@@ -1,5 +1,5 @@
 ---
-title: ATOM Vol.18 BLACKOUT｜Techno Event｜12.26 台北
+title: ATOM 台北電音活動｜Vol.18 BLACKOUT 12.26
 description: ATOM Vol.18 BLACKOUT，2026 年 12 月 26 日（六）22:00–03:00 在台北。Hypnotic techno event，DJ：Mosquito、Migo Lee、Angela Bu、HER。預售 NT$500 到 12/25 23:59。
 url: https://atomtaipei.github.io/zh/
 last_updated: 2026-12-23
