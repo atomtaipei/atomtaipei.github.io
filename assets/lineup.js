@@ -3,7 +3,9 @@
   var lu = document.querySelector('.lu');
   if (!lu) return;
   var stage = lu.querySelector('.lu-stage'), sweep = lu.querySelector('.lu-sweep');
-  var ctl = lu.querySelector('.lu-ctl');
+  var ctl = lu.querySelector('.lu-ctl'), panel = lu.querySelector('.lu-panel');
+  /* tap the photo to skip its entrance */
+  panel.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.dj-fig')) panel.classList.add('skip'); });
   var order = Array.prototype.map.call(lu.querySelectorAll('.lu-nm'), function (b) { return b.getAttribute('data-dj'); });
   var triggers = lu.querySelectorAll('.lu-hit, .lu-nm');
   var cur = -1, opener = null;
@@ -16,6 +18,7 @@
     if (i >= 0) stage.style.setProperty('--x', (i * 25 + 12.5) + '%');
   }
   function show(i, fromTap) {
+    stopDemo();
     cur = (i + order.length) % order.length;
     mark(cur);
     lu.querySelectorAll('.lu .bio').forEach(function (b) { b.classList.remove('on'); });
@@ -24,13 +27,11 @@
     b.style.animation = 'none'; void b.offsetWidth; b.style.animation = '';
     ctl.hidden = false; lu.classList.add('open'); document.documentElement.classList.add('lu-on');
     sweep.classList.remove('go'); void sweep.offsetWidth; sweep.classList.add('go');
+    panel.classList.remove('skip');
+    document.documentElement.classList.add('lu-seen');
     if (narrow()) {
-      lu.querySelector('.lu-panel').scrollTop = 0;
-      if (fromTap) {
-        var left = lu.querySelector('.lu-left'), r = left.getBoundingClientRect();
-        if (r.top < 40 || r.top > 120) left.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
-        ctl.querySelector('[data-go="0"]').focus({ preventScroll: true });
-      }
+      panel.scrollTop = 0;
+      if (fromTap) ctl.querySelector('[data-go="0"]').focus({ preventScroll: true });
     }
   }
   function close() {
@@ -39,6 +40,42 @@
     ctl.hidden = true; lu.classList.remove('open'); document.documentElement.classList.remove('lu-on');
     if (opener) opener.focus({ preventScroll: true });
   }
+  /* play once: a light passes over each DJ and their photo rises, so people see what a tap does */
+  var hits = lu.querySelectorAll('.lu-hit'), timers = [], playing = false;
+  function stopDemo() {
+    if (!playing && !timers.length) return;
+    timers.forEach(clearTimeout); timers = []; playing = false;
+    stage.classList.remove('demo');
+    Array.prototype.forEach.call(hits, function (h) { h.classList.remove('peek'); });
+    if (cur < 0) stage.style.removeProperty('--x');
+    ['pointerdown', 'touchstart', 'wheel', 'keydown'].forEach(function (e) { window.removeEventListener(e, stopDemo, true); });
+    window.removeEventListener('scroll', stopDemo, true);
+  }
+  function playDemo() {
+    if (reduce || cur >= 0 || document.documentElement.classList.contains('lu-seen')) return;
+    var r = stage.getBoundingClientRect();
+    if (r.bottom < 80 || r.top > window.innerHeight - 80) return;
+    playing = true; stage.classList.add('demo');
+    var step = 850;
+    Array.prototype.forEach.call(hits, function (h, i) {
+      timers.push(setTimeout(function () {
+        Array.prototype.forEach.call(hits, function (o) { o.classList.remove('peek'); });
+        stage.style.setProperty('--x', (i * 25 + 12.5) + '%');
+        sweep.classList.remove('go'); void sweep.offsetWidth; sweep.classList.add('go');
+        h.classList.add('peek');
+      }, i * step));
+    });
+    timers.push(setTimeout(function () { Array.prototype.forEach.call(hits, function (o) { o.classList.remove('peek'); }); }, hits.length * step - 150));
+    timers.push(setTimeout(stopDemo, hits.length * step + 250));
+  }
+  ['pointerdown', 'touchstart', 'wheel', 'keydown'].forEach(function (e) { window.addEventListener(e, stopDemo, { capture: true, passive: true }); });
+  window.addEventListener('scroll', stopDemo, { capture: true, passive: true });
+  window.__luDemo = function () { document.documentElement.classList.remove('lu-seen'); stopDemo();
+    ['pointerdown', 'touchstart', 'wheel', 'keydown'].forEach(function (e) { window.addEventListener(e, stopDemo, { capture: true, passive: true }); });
+    window.addEventListener('scroll', stopDemo, { capture: true, passive: true }); playDemo(); };
+  var startDemo = function () { timers.push(setTimeout(playDemo, 1000)); };
+  if (document.readyState === 'complete') startDemo(); else window.addEventListener('load', startDemo);
+
   Array.prototype.forEach.call(triggers, function (b) {
     b.addEventListener('click', function () {
       var i = order.indexOf(b.getAttribute('data-dj'));

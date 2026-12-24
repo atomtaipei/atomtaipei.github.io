@@ -315,3 +315,136 @@ html:not(.js) .lu-intro { display: none; }
   .hero-meta { padding-bottom: 6px; }
 }
 .dj-hd { flex: 1 1 auto; }
+
+/* round 6: presale + door price together (presale greys out after 25 Dec 23:59 Taipei time),
+   tap cue on the lineup, big single photos */
+.tix { display: grid; gap: 2px; }
+.tix b { color: var(--fg); }
+.tk-end { display: none; font-style: normal; margin-left: 6px; padding: 0 5px; border: 1px solid #444; border-radius: 3px; font-size: 10px; letter-spacing: .08em; color: #8c8c8c; text-decoration: none; }
+html.presale-over .tk-pre, html.presale-over .tk-pre b, html.presale-over .tk-pre span { color: #5a5a5a; }
+html.presale-over .tk-pre b { text-decoration: line-through; text-decoration-thickness: 1px; }
+html.presale-over .tk-end { display: inline-block; }
+.lu-intro .tix { margin: 0; color: var(--muted); }
+.lu-intro .tk-door b { color: #cfcfcf; }
+html.presale-over .lu-intro .tk-door { order: -1; }
+html.presale-over .lu-intro .tk-door b { color: var(--fg); }
+
+.lu-cue { display: none; }
+.js .lu-cue { display: flex; align-items: center; gap: 8px; position: absolute; left: 50%; top: 13.2%; transform: translateX(-50%); z-index: 2; margin: 0;
+  padding: 5px 12px 5px 10px; border: 1px solid rgba(179,22,26,.9); border-radius: 999px; background: rgba(0,0,0,.72);
+  color: #f2f2f2; font-size: 12px; letter-spacing: .14em; white-space: nowrap; pointer-events: none; }
+.lu-cue i { width: 7px; height: 7px; border-radius: 50%; background: var(--red-hi); box-shadow: 0 0 0 0 rgba(179,22,26,.7); animation: lu-dot 1.8s ease-out infinite; }
+@keyframes lu-dot { 0% { box-shadow: 0 0 0 0 rgba(179,22,26,.7); } 70%, 100% { box-shadow: 0 0 0 8px rgba(179,22,26,0); } }
+.lu-hit { position: relative; }
+.lu.open .lu-cue { opacity: 0; transition: opacity .2s; }
+
+/* single photo: big, never cropped, same size for all four */
+.lu .bio .dj-head { display: block; margin-bottom: 18px; }
+.dj-fig { position: relative; display: block; overflow: hidden; margin: 0 0 16px; }
+.dj-pic { display: block; width: 100%; max-width: 440px; height: auto; background: #0d0d0d; }
+.lu .bio .dj-hd h3 { font-size: clamp(36px, 3.6vw, 56px); }
+@media (max-width: 860px) {
+  .js .lu-panel { max-height: 92vh; max-height: 92dvh; }
+  .js .lu-ctl { margin-bottom: 10px; padding-bottom: 8px; }
+  .dj-fig { margin: 0 -20px 14px; background: #0d0d0d; }
+  .dj-pic { width: auto; max-width: 100%; max-height: calc(92vh - 150px); max-height: calc(92dvh - 150px); margin: 0 auto; }
+  .lu .bio .dj-hd h3 { font-size: 30px; }
+}
+
+/* how the single photo appears: black-out reveal (data-fx on .lu-panel) */
+.dj-fig::after { content: ""; position: absolute; left: 0; right: 0; top: 48%; height: 2px; margin-top: -1px; opacity: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgba(255,255,255,0), #fff 30%, #fff 70%, rgba(255,255,255,0)); box-shadow: 0 0 18px 4px rgba(255,255,255,.55); }
+/* 1 black-out reveal: dark, then the light line opens up and down */
+[data-fx="reveal"] .bio.on .dj-pic { animation: fx-reveal 1s cubic-bezier(.3,.6,.2,1) .25s both; }
+[data-fx="reveal"] .bio.on .dj-fig::after { animation: fx-line 1s ease-out .25s both; }
+@keyframes fx-reveal { 0% { clip-path: inset(48% 0 52% 0); filter: brightness(0); } 25% { clip-path: inset(47% 0 51% 0); filter: brightness(1.8); }
+  100% { clip-path: inset(0 0 0 0); filter: none; } }
+@keyframes fx-line { 0% { opacity: 0; transform: scaleX(0); } 22% { opacity: 1; transform: scaleX(1); } 60% { opacity: .7; } 100% { opacity: 0; transform: scaleX(1); } }
+.lu-panel.skip .dj-pic, .lu-panel.skip .dj-fig::before, .lu-panel.skip .dj-fig::after { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .lu-cue i, .bio.on .dj-pic, .bio.on .dj-fig::before, .bio.on .dj-fig::after { animation: none !important; }
+}
+
+/* buy bar: presale on top until it ends, then door price on top and presale greyed */
+@media (max-width: 860px) {
+  .buybar-p.tix { gap: 1px; line-height: 1.25; }
+  .buybar-p.tix > span { font-family: var(--sans); font-size: inherit; color: inherit; letter-spacing: 0; }
+  .buybar .tk-pre b { font-size: 15px; font-weight: 800; }
+  .buybar .tk-pre > span { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: .02em; }
+  .buybar .tk-door b { font-family: var(--mono); font-size: 11px; font-weight: 700; color: #d6d6d6; letter-spacing: .02em; }
+  html.presale-over .buybar .tk-door { order: -1; }
+  html.presale-over .buybar .tk-door b { font-family: var(--sans); font-size: 15px; font-weight: 800; color: var(--fg); letter-spacing: 0; }
+  html.presale-over .buybar .tk-pre b { font-size: 11px; font-weight: 600; }
+  html.presale-over .buybar .tk-pre > span { color: #5a5a5a; }
+  .buybar .tk-end { font-family: var(--mono); }
+}
+
+/* round 7: the lineup shows what a tap does. On load it plays once: a light passes over each DJ and
+   their photo rises from them. Then each DJ keeps a ring with a plus (the ATOM rings). On desktop,
+   hovering a DJ lights them up, dims the others and lifts their photo. */
+.lu-hit { overflow: visible; }
+.lu-hit:hover { background: none; }
+.lu-hit::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.62); opacity: 0; transition: opacity .25s ease; pointer-events: none; }
+.lu-stage.demo .lu-hit:not(.peek)::after { opacity: 1; }
+@media (hover: hover) {
+  .lu-hits:hover .lu-hit:not(:hover)::after { opacity: 1; }
+}
+.lu-hits:has(.lu-hit:focus-visible) .lu-hit:not(:focus-visible)::after { opacity: 1; }
+.lu-stage.sel .lu-hit::after { opacity: 0 !important; }
+
+/* the ring: an outer ring, an inner ring with a plus, and a slow ripple */
+.lu-plus { display: none; }
+.js .lu-plus { display: block; position: absolute; left: 50%; top: 62%; width: 40px; height: 40px; margin: -20px 0 0 -20px; z-index: 2;
+  border-radius: 50%; border: 1px solid rgba(255,255,255,.55); pointer-events: none; transition: opacity .2s, transform .2s; }
+.lu-plus::before { content: ""; position: absolute; inset: -1px; border-radius: 50%; border: 1px solid rgba(255,255,255,.9);
+  animation: lu-ripple 2.4s ease-out calc(var(--i) * .3s + 4.6s) infinite; opacity: 0; }
+.lu-plus i { position: absolute; left: 50%; top: 50%; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%;
+  background: rgba(179,22,26,.92); box-shadow: 0 0 0 1px rgba(255,255,255,.85), 0 2px 10px rgba(0,0,0,.6); }
+.lu-plus i::before, .lu-plus i::after { content: ""; position: absolute; left: 50%; top: 50%; background: #fff; }
+.lu-plus i::before { width: 12px; height: 2px; margin: -1px 0 0 -6px; }
+.lu-plus i::after { width: 2px; height: 12px; margin: -6px 0 0 -1px; }
+@keyframes lu-ripple { 0% { opacity: .9; transform: scale(1); } 80%, 100% { opacity: 0; transform: scale(1.9); } }
+html.lu-seen .lu-plus::before { animation: none; }
+.lu-hit[aria-expanded="true"] .lu-plus, .lu-hit.peek .lu-plus { opacity: 0; }
+@media (hover: hover) { .lu-hit:hover .lu-plus { transform: scale(1.12); } }
+
+/* the photo that rises from the DJ: in the lower half of their column, never over the face */
+.lu-peek { display: none; }
+.js .lu-peek { display: block; position: absolute; left: 50%; top: 38%; width: 76%; aspect-ratio: 4 / 5; margin-left: -38%; z-index: 3;
+  border: 1px solid rgba(255,255,255,.85); box-shadow: 0 10px 30px rgba(0,0,0,.75), 0 0 0 1px #000; background: #0d0d0d;
+  opacity: 0; transform: translateY(16%) scale(.6); transform-origin: 50% 70%; pointer-events: none;
+  transition: opacity .22s ease, transform .3s cubic-bezier(.2,.8,.2,1); }
+.lu-peek img { display: block; width: 100%; height: 100%; }
+.lu-hit.peek .lu-peek { opacity: 1; transform: none; }
+@media (hover: hover) {
+  .lu-hit:hover .lu-peek { opacity: 1; transform: translateY(4%) rotate(-3deg) scale(.86); }
+}
+.lu-hit:focus-visible .lu-peek { opacity: 1; transform: translateY(4%) rotate(-3deg) scale(.86); }
+.lu-stage.sel .lu-peek { opacity: 0 !important; }
+.lu-stage.demo .lu-sweep { transition: left .3s ease; }
+
+/* the short line on the image is only a helper */
+.js .lu-cue { font-size: 11px; letter-spacing: .1em; padding: 4px 11px 4px 9px; }
+html.lu-seen .lu-cue i { animation: none; }
+
+/* names below look like buttons, each with a plus */
+.lu-names { gap: 6px; padding: 8px 0 0; border-top: 0; }
+.lu-nm { border: 1px solid #3a3a3a; border-radius: 6px; background: #0d0d0d; }
+.lu-nm:last-child { border-right: 1px solid #3a3a3a; }
+.lu-nm b { display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
+.lu-nm-p { display: inline-grid; place-items: center; width: 15px; height: 15px; border-radius: 50%; background: var(--red); color: #fff;
+  font-family: var(--sans); font-size: 12px; font-weight: 700; line-height: 1; flex: 0 0 auto; }
+.lu-nm[aria-expanded="true"] .lu-nm-p { background: #000; }
+@media (hover: hover) { .lu-nm:hover { border-color: var(--red-hi); } }
+@media (max-width: 860px) {
+  .lu-names { gap: 4px; padding: 6px 6px 0; border-bottom: 0; }
+  .lu-nm b { gap: 3px; }
+  .lu-nm-p { width: 13px; height: 13px; font-size: 11px; }
+  .js .lu-plus { width: 34px; height: 34px; margin: -17px 0 0 -17px; }
+  .lu-plus i { width: 22px; height: 22px; margin: -11px 0 0 -11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lu-plus::before { animation: none; }
+  .lu-peek, .lu-hit::after, .lu-plus { transition: none; }
+}
