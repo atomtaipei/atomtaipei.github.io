@@ -597,3 +597,12 @@ html.js .lu .bio + .bio { margin-top: 0; }
   html.js .lu-panel::-webkit-scrollbar-track { background: transparent; }
   html.js .lu-panel::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 2px; }
 }
+
+/* narrow two-pane (folded iPhone held sideways): smaller buy bar so it stays clear of the open profile */
+@media (min-width: 600px) and (max-width: 819px) and (min-aspect-ratio: 5/4) and (min-height: 340px) {
+  html .buybar { gap: 8px; padding: 6px 6px 6px 10px; }
+  html .buybar .btn { padding: 10px 10px; font-size: 12px; letter-spacing: .04em; }
+  html.presale-over .buybar .tk-pre > span { font-size: 10px; letter-spacing: 0; }
+  html.presale-over .buybar .tk-end { font-size: 9px; }
+  html.presale-over .hero { padding-bottom: 116px; }
+}
