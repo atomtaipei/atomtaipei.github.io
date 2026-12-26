@@ -448,3 +448,152 @@ html.lu-seen .lu-cue i { animation: none; }
   .lu-plus::before { animation: none; }
   .lu-peek, .lu-hit::after, .lu-plus { transition: none; }
 }
+
+/* round 9: iPhone Duo and other foldables. Same page, the layout follows the screen shape.
+   Folded (outer screen) = the phone layout. Open and wide = two panes split at the hinge:
+   lineup / single photo on the left, title, date, price and bio on the right; nothing important
+   in the middle 44px. Opening or closing keeps the open DJ (no reload, the intro does not replay). */
+
+/* only one profile shows at a time: no gap above the 2nd-4th (that gap pushed their photo down) */
+html.js .lu .bio + .bio { margin-top: 0; }
+/* phone sheet: less empty space between the arrow buttons and the single photo */
+@media (max-width: 860px) {
+  html.js .lu-ctl { padding: 14px 20px 4px; margin-bottom: 6px; }
+  html.js .lu-ctl button { height: 40px; }
+  html.js .lu-ctl::before { top: 5px; }
+  html.js .dj-pic { max-height: calc(92dvh - 120px); width: min(100%, calc((92dvh - 120px) * .8)); }
+}
+
+/* wide (iPhone Duo open, or folded and turned sideways; phones sideways; small tablets; narrow laptop windows) */
+@media (min-width: 600px) and (max-width: 1024px) and (min-aspect-ratio: 5/4) and (min-height: 340px) {
+  /* top bar instead of the side rail */
+  html .rail { position: sticky; top: 0; bottom: auto; width: auto; height: 56px; border-right: 0; border-bottom: 1px solid var(--line); }
+  html .rail-home { top: 10px; left: 20px; }
+  html .rail-home img { width: 36px; height: 36px; }
+  html .rail .v { position: absolute; top: 18px !important; left: auto; width: auto; margin: 0; transform: none; font-size: 12px; letter-spacing: .12em; }
+  html .rail .v-ig { right: 20px; }
+  html .rail .v-lang { right: 128px; }
+  html .rail .v-tix { right: 202px; }
+  html .wrap { margin-left: 0; }
+  html .top { display: none; }
+  html .m-only { display: none; }
+
+  /* first screen: two equal panes with a 44px gap on the hinge */
+  html .hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(0, 1fr); height: calc(100vh - 56px); height: calc(100dvh - 56px);
+    padding: 16px 20px 104px; overflow: hidden; }
+  html .hero #lineup, html .hero .lu { display: contents; }
+  html .hero .band-open { grid-column: 3; grid-row: 1; height: auto; padding: 4px 0 6px; border: 0; text-align: left; }
+  html .hero .band-open .w { font-size: clamp(30px, min(6.4vw, 9.5vh), 64px); line-height: .95; white-space: normal; letter-spacing: -.035em; }
+  html .hero-meta { grid-column: 3; grid-row: 2; padding: 6px 0 12px; font-size: 12px; letter-spacing: .04em; }
+
+  /* left pane: lineup, centred, as big as the height allows */
+  html .lu-left { position: absolute; left: 20px; top: 16px; bottom: 16px; width: calc((100% - 84px) / 2);
+    display: flex; flex-direction: column; justify-content: center; align-items: center; container-type: size; }
+  html .lu-stage { width: min(100cqw, calc((100cqh - 56px) * .8)); height: auto; flex: 0 0 auto; }
+  html .lu-names { width: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 6px 0 0; border: 0; }
+  html .lu-nm { height: 50px; min-height: 0; padding: 4px 2px; }
+  html .lu-nm b { font-size: 11px; white-space: nowrap; }
+  html .lu.open .lu-stage { visibility: hidden; }
+  html .lu-nm .mono { font-size: 10px; }
+  html .lu-hint { display: none; }
+
+  /* right pane: intro, or the open DJ's name, time and bio; scrolls on its own */
+  html.js .lu-panel { grid-column: 3; grid-row: 3; position: static; z-index: auto; display: flex; flex-direction: column; min-height: 0;
+    max-height: none; overflow-y: auto; overscroll-behavior: contain; background: none; border: 0; border-radius: 0; box-shadow: none;
+    padding: 0; transform: none; visibility: visible; transition: none; }
+  html.js .lu-panel::after { content: ''; display: block; flex: none; position: sticky; bottom: 0; height: 32px; margin-top: auto;
+    background: linear-gradient(rgba(0, 0, 0, 0), #000); pointer-events: none; }
+  html .lu-intro { display: block; }
+  html .lu.open .lu-intro { display: none; }
+  html .lu-intro .tag { font-size: 20px; line-height: 1.5; margin: 6px 0 0; }
+  html .lu-intro .tix, html .lu-intro .cta { display: none; }
+  html.js .lu-ctl { order: -1; position: sticky; top: 0; z-index: 1; margin: 0 0 10px; padding: 0 0 8px; background: #000; justify-content: flex-start; }
+  html.js .lu-ctl::before { display: none; }
+  html.js .lu-ctl button { height: 40px; }
+  html.js .lu-ctl button[data-go="0"] { margin-left: auto; width: 44px; padding: 0; font-size: 22px; font-family: var(--sans); }
+  html.js .lu-x-w { display: none; }
+  html.js .lu-x-i { display: inline; }
+  html.js .lu .bio.on { animation: duo-in .35s ease both; }
+  html .lu .bio .dj-head { margin-bottom: 12px; }
+  html .lu .bio .dj-hd h3 { font-size: clamp(32px, 4.4vw, 44px); }
+  html .lu .bio .dj-genre { font-size: 11px; margin-top: 6px; }
+  html .lu .bio p { font-size: 15px; }
+
+  /* the single photo takes the lineup's place in the left pane (same box, never cropped) */
+  html .dj-fig { position: absolute; left: 20px; top: 16px; bottom: 72px; width: calc((100% - 84px) / 2); height: auto;
+    margin: 0; z-index: 4; background: #000; }
+  html .dj-pic { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; object-fit: contain; }
+
+  /* buy bar: always there, on the right pane, clear of the hinge */
+  html .buybar { display: flex; align-items: center; gap: 12px; position: fixed; z-index: 25; bottom: 12px; bottom: calc(12px + env(safe-area-inset-bottom));
+    left: calc(50% + 22px); right: 20px; padding: 8px 8px 8px 14px; background: rgba(0,0,0,.94); border: 1px solid #3a3a3a;
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); transform: none; visibility: visible; transition: none; }
+  html.lu-on .buybar { transform: none; visibility: visible; }
+  html .buybar-p { flex: 1 1 auto; min-width: 0; margin: 0; display: grid; gap: 1px; line-height: 1.25; }
+  html .buybar-p.tix > span { font-family: var(--sans); font-size: inherit; color: inherit; letter-spacing: 0; }
+  html .buybar .tk-pre b { font-size: 15px; font-weight: 800; }
+  html .buybar .tk-pre > span { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: .02em; }
+  html .buybar .tk-door b { font-family: var(--mono); font-size: 11px; font-weight: 700; color: #d6d6d6; letter-spacing: .02em; }
+  html.presale-over .buybar .tk-door { order: -1; }
+  html.presale-over .buybar .tk-door b { font-family: var(--sans); font-size: 15px; font-weight: 800; color: var(--fg); letter-spacing: 0; }
+  html.presale-over .buybar .tk-pre b { font-size: 11px; font-weight: 600; }
+  html.presale-over .buybar .tk-pre > span { color: #5a5a5a; }
+  html .buybar .tk-end { font-family: var(--mono); }
+  html .buybar .btn { flex: 0 0 auto; padding: 11px 16px; font-size: 14px; letter-spacing: .08em; white-space: nowrap; }
+  html body { padding-bottom: 72px; }
+
+  /* below the first screen: two columns that also split at the hinge */
+  html .band { height: 120px; }
+  html .band .w { font-size: 84px; line-height: 120px; }
+  html .band .sub { left: 20px; }
+  html .hero-text, html .pad, html footer { padding-left: 20px; padding-right: 20px; }
+  html .panel, html .panel-2 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 44px; padding: 28px 20px 40px; }
+  html .gal { margin: 0; }
+  html .gal-track { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 44px; overflow: visible; padding: 0; margin: 0 0 14px; }
+  html .gal-track li { flex: none; margin: 0 !important; }
+  html .gal-count { display: none; }
+}
+@media (min-width: 600px) and (max-width: 1024px) and (min-aspect-ratio: 5/4) and (min-height: 340px) and (max-height: 699px) {
+  /* short screens: while a DJ is open, their bio gets the whole right pane */
+  html.lu-on .hero .band-open, html.lu-on .hero-meta { display: none; }
+}
+@container (max-width: 380px) { html .lu-nm .mono { display: none; } html .lu-nm { padding: 4px 2px; } html .lu-nm b { font-size: 8.5px; letter-spacing: 0; gap: 2px; } html .lu-nm-p { width: 10px; height: 10px; font-size: 8px; transform: none; margin: 0; } }
+@keyframes duo-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* small phones sideways (narrower than 600px): lineup fits the height,
+   and the profile sheet shows the photo beside the name and bio */
+@media (max-width: 599px) and (max-height: 479px) and (orientation: landscape) {
+  html .hero .lu { grid-template-columns: minmax(0, 1fr); }
+  html .lu-left { display: flex; flex-direction: column; align-items: center; width: 100%; }
+  html .lu-stage, html .lu-names { width: min(100%, calc((100vh - 130px) * .8)); width: min(100%, calc((100dvh - 130px) * .8)); }
+  html.js .lu .bio.on { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: start; }
+  html .lu .bio .dj-head { display: contents; }
+  html .dj-fig { grid-column: 1; grid-row: 1 / span 2; margin: 0; width: calc((92dvh - 110px) * .8); }
+  html .dj-hd { grid-column: 2; grid-row: 1; margin-bottom: 10px; }
+  html .dj-body { grid-column: 2; grid-row: 2; }
+  html.js .dj-pic { width: 100%; max-height: calc(92dvh - 110px); }
+}
+
+/* open and upright (iPhone Duo inner screen held tall): the hinge runs across the middle,
+   so the lineup sits in the upper half and the profile sheet in the lower half, photo beside the bio */
+@media (min-width: 560px) and (max-width: 860px) and (orientation: portrait) and (min-height: 760px) and (max-height: 1000px) {
+  html .hero .lu { grid-template-columns: minmax(0, 1fr); }
+  html .lu-left { display: flex; flex-direction: column; align-items: center; width: 100%; }
+  html .lu-stage, html .lu-names { width: min(calc(100% - 40px), calc((100dvh - 330px) * .8)); margin-left: auto; margin-right: auto; }
+  html.js .lu-panel { max-height: calc(50vh - 22px); max-height: calc(50dvh - 22px); }
+  html.js .lu .bio.on { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: start; }
+  html .lu .bio .dj-head { display: contents; }
+  html .dj-fig { grid-column: 1; grid-row: 1 / span 2; margin: 0; width: calc((50dvh - 110px) * .8); background: none; }
+  html .dj-hd { grid-column: 2; grid-row: 1; margin-bottom: 10px; }
+  html .dj-body { grid-column: 2; grid-row: 2; }
+  html.js .dj-pic { width: 100%; max-height: calc(50dvh - 110px); }
+}
+
+/* two-pane: dark, thin scrollbar on the bio area (still scrollable) */
+@media (min-width: 600px) and (max-width: 1024px) and (min-aspect-ratio: 5/4) and (min-height: 340px) {
+  html.js .lu-panel { scrollbar-width: thin; scrollbar-color: #2a2a2a transparent; }
+  html.js .lu-panel::-webkit-scrollbar { width: 4px; }
+  html.js .lu-panel::-webkit-scrollbar-track { background: transparent; }
+  html.js .lu-panel::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 2px; }
+}
