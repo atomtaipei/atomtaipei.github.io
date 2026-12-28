@@ -1,7 +1,7 @@
 /* ATOM LINEUP spotlight. Profiles are plain HTML; this only shows one at a time. */
 (function () {
   var lu = document.querySelector('.lu');
-  if (!lu) return;
+  if (!lu || !lu.querySelector('.lu-ctl')) return;
   var stage = lu.querySelector('.lu-stage'), sweep = lu.querySelector('.lu-sweep');
   var ctl = lu.querySelector('.lu-ctl'), panel = lu.querySelector('.lu-panel');
   /* tap the photo to skip its entrance */
