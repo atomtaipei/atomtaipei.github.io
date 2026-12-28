@@ -32,8 +32,7 @@ Listed on Resident Advisor: https://ra.co/events/2615202
 | Date | Saturday 9 January 2027 |
 | Time | 23:00–05:00 |
 | Location | Taipei |
-| Organisers | GLOWERA × TAIPEI:MIX |
-| Co-organiser | ATOM |
+| Co-organisers | GLOWERA × TAIPEI:MIX × ATOM |
 
 https://atomtaipei.github.io/secret-glow/
 
