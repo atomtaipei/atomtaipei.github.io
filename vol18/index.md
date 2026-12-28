@@ -1,13 +1,13 @@
 ---
 title: ATOM Vol.18 BLACKOUT | Hypnotic Techno in Taipei, 26 Dec 2026
-description: ATOM Vol.18 BLACKOUT, Saturday 26 December 2026, 22:00–03:00, Taipei. A night of hypnotic techno with Mosquito, Migo Lee, Angela Bu and HER. Presal...
+description: ATOM Vol.18 BLACKOUT has ended. A hypnotic techno event in Taipei on Saturday 26 December 2026, 22:00–03:00. Announced lineup: Mosquito, Migo Lee, Angela Bu and HER.
 url: https://atomtaipei.github.io/vol18/
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 ---
 
 # ATOM Vol.18 BLACKOUT
 
-ATOM Vol.18 BLACKOUT is a hypnotic techno event in Taipei on Saturday 26 December 2026, from 10 pm to 3 am, with DJs Mosquito, Migo Lee, Angela Bu and HER. Presale tickets are NT$500 until 25 December, 23:59; door tickets are NT$600.
+ATOM Vol.18 BLACKOUT has ended. The hypnotic techno event took place in Taipei on Saturday 26 December 2026, from 10 pm to 3 am. Announced lineup: Mosquito, Migo Lee, Angela Bu and HER.
 
 Once the lights go out, only the sound is left.
 
@@ -15,17 +15,27 @@ Once the lights go out, only the sound is left.
 
 | | |
 |---|---|
+| Status | ENDED |
 | Date | Saturday 26 December 2026 |
 | Time | 22:00–03:00 |
-| Location | Taipei. The exact location is in the ticket form |
+| Location | Taipei |
 | Music | Hypnotic techno |
 | Dress code | All black |
-| Presale | NT$500, until Fri 25 Dec, 23:59 |
-| Group of 5 | NT$2,000, until Fri 25 Dec, 23:59 |
-| Door | NT$600 |
 
-Get tickets: https://www.surveycake.com/s/kQylm
 Listed on Resident Advisor: https://ra.co/events/2615202
+
+## COMING UP (CO-ORGANISED)
+
+| | |
+|---|---|
+| Event | Secret Glow Cyber Punk Edition |
+| Date | Saturday 9 January 2027 |
+| Time | 23:00–05:00 |
+| Location | Taipei |
+| Organisers | GLOWERA × TAIPEI:MIX |
+| Co-organiser | ATOM |
+
+https://atomtaipei.github.io/secret-glow/
 
 ## LINEUP
 
