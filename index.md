@@ -1,61 +1,49 @@
 ---
-title: ATOM Vol.18 BLACKOUT | 26 Dec 2026 Techno Event in Taipei
-description: ATOM Vol.18 BLACKOUT, Saturday 26 December 2026, 22:00–03:00, Taipei. A night of hypnotic techno with Mosquito, Migo Lee, Angela Bu and HER. Presal...
+title: ATOM Taipei | Techno and Electronic Music Events in Taipei
+description: ATOM is an electronic music series in Taipei, 18 editions in three years. Coming up, co-organised by ATOM: Secret Glow Cyber Punk Edition, Saturday 9 January 2027, 23:00–05:00, Taipei.
 url: https://atomtaipei.github.io/
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 ---
 
-# ATOM Vol.18 BLACKOUT
+# Secret Glow Cyber Punk Edition
 
-ATOM Vol.18 BLACKOUT is a hypnotic techno event in Taipei on Saturday 26 December 2026, from 10 pm to 3 am, with DJs Mosquito, Migo Lee, Angela Bu and HER. Presale tickets are NT$500 until 25 December, 23:59; door tickets are NT$600.
+Secret Glow Cyber Punk Edition takes place in Taipei on Saturday 9 January 2027, from 11 pm to 5 am. It is organised by GLOWERA and TAIPEI:MIX, with ATOM as co-organiser. Two rooms, ten acts.
 
-Once the lights go out, only the sound is left.
+Two rooms, projectors and lights everywhere.
 
 ## INFO
 
 | | |
 |---|---|
-| Date | Saturday 26 December 2026 |
-| Time | 22:00–03:00 |
-| Location | Taipei. The exact location is in the ticket form |
-| Music | Hypnotic techno |
-| Dress code | All black |
-| Presale | NT$500, until Fri 25 Dec, 23:59 |
-| Group of 5 | NT$2,000, until Fri 25 Dec, 23:59 |
-| Door | NT$600 |
-
-Get tickets: https://www.surveycake.com/s/kQylm
-Listed on Resident Advisor: https://ra.co/events/2615202
+| Date | Saturday 9 January 2027 |
+| Time | 23:00–05:00 |
+| Location | Taipei |
+| Music | Indie Dance / Melodic Techno / Bass House / Afro Tech / Amapiano / Techno / Trance |
+| Organisers | GLOWERA × TAIPEI:MIX |
+| Co-organiser | ATOM |
 
 ## LINEUP
 
-### 22:00–23:30 MOSQUITO
-Hypnotic / Raw Techno / Hard Groove
+- SAM RITTER
+- SHAWN
+- JULIAN
+- JULIA CHEN
+- SHAW
+- JOEL
+- SHOW PROJECT
+- VIBE
+- DEVOO
+- STATUS KUO
 
-Deep, heavy low end, looping rhythms and dark, slightly psychedelic tones. Rather than the burst of a drop, Mosquito builds detail layer by layer and lets the tension grow. The first ninety minutes after the lights go out: one steady groove that pulls the whole room into the same breath.
+## LAST EVENT
 
-Instagram: https://www.instagram.com/dj_mosquito.o/
+| | |
+|---|---|
+| Event | ATOM Vol.18 BLACKOUT |
+| Date | Saturday 26 December 2026 |
+| Status | ENDED |
 
-### 23:30–00:30 MIGO LEE
-Techno / Acid / Electro
-
-From Taipei. Started with tech house in 2015 and moved through house, minimal, breaks, techno and hard techno. Layered drums and hi-hats over thick low-end grooves, with a touch of acid and electro space. Former resident at CÉ LA VI Taipei; has played B1, Pipe and OMNI in Taipei, Earthfest and Eden Hill, and abroad at CodeSundays at 77club (Sydney), TECHNIQUE (Brisbane), Subvert (Adelaide), The Lighthouse (Saigon) and Kinki Lounge (Canada).
-
-Instagram: https://www.instagram.com/migodroptop/
-
-### 00:30–01:30 ANGELA BU
-House / Tech House / Techno
-
-DJ and experience curator. Debuted in December 2020 at an underground club in Taiwan, moving between house, tech house and techno. Played ULTRA Taiwan, S2O and CÉ LA VI in 2023, and in the past two years Hokkaido, Tokyo, Beijing, Bangkok and Kuala Lumpur. Founder of Airplane Mode TW, which pairs music with wellbeing, and of the house series VIBE BU VIBE; resident DJ at NTD EATERY, InterContinental Taipei.
-
-Instagram: https://www.instagram.com/angelaorbu/
-
-### 01:30–02:30 HER
-Hypnotic Techno / Industrial
-
-Her Chen (陳鶴) came to electronic music from tattooing and works as a DJ, producer and promoter. She founded Higan Bana, which co-hosted SIGNAL | NØISE with Mixmag Asia this February. Her label Red Crane Records released Manifestation and, in October, Backlit (逆光); its track Wang Fei (亡妃) uses qipao and mountain mist to tell the history of Taiwanese women. She has played Final, The Hook and Pipe. Her sound: hypnotic techno with an industrial texture.
-
-Instagram: https://www.instagram.com/her_444_/
+https://atomtaipei.github.io/vol18/
 
 ## ABOUT ATOM
 
