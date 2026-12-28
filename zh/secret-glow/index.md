@@ -1,13 +1,13 @@
 ---
 title: Secret Glow Cyber Punk Edition｜台北電音活動 2027.1.9（六）
-description: Secret Glow Cyber Punk Edition，2027 年 1 月 9 日（六）23:00–05:00 在台北。GLOWERA 和 TAIPEI:MIX 主辦，ATOM 協辦，兩個空間、十組 DJ。
+description: Secret Glow Cyber Punk Edition，2027 年 1 月 9 日（六）23:00–05:00 在台北。GLOWERA、TAIPEI:MIX、ATOM 共同主辦，兩個空間、十組 DJ。
 url: https://atomtaipei.github.io/zh/secret-glow/
 last_updated: 2026-12-28
 ---
 
 # Secret Glow Cyber Punk Edition
 
-Secret Glow Cyber Punk Edition 在 2027 年 1 月 9 日（六）晚上 11 點到隔天早上 5 點，於台北舉辦。GLOWERA 和 TAIPEI:MIX 主辦，ATOM 協辦，兩個空間、十組 DJ。
+Secret Glow Cyber Punk Edition 在 2027 年 1 月 9 日（六）晚上 11 點到隔天早上 5 點，於台北舉辦。GLOWERA、TAIPEI:MIX、ATOM 共同主辦，兩個空間、十組 DJ。
 
 兩個空間，投影和燈光佈滿全場。
 
@@ -19,8 +19,7 @@ Secret Glow Cyber Punk Edition 在 2027 年 1 月 9 日（六）晚上 11 點到
 | 時間 | 23:00–05:00 |
 | 地點 | 台北 |
 | 音樂 | Indie Dance / Melodic Techno / Bass House / Afro Tech / Amapiano / Techno / Trance |
-| 主辦 | GLOWERA × TAIPEI:MIX |
-| 協辦 | ATOM |
+| 共同主辦 | GLOWERA × TAIPEI:MIX × ATOM |
 
 ## 陣容
 
