@@ -1,61 +1,49 @@
 ---
-title: ATOM 台北電音活動｜Vol.18 BLACKOUT 12.26
-description: ATOM Vol.18 BLACKOUT，2026 年 12 月 26 日（六）22:00–03:00 在台北。Hypnotic techno event，DJ：Mosquito、Migo Lee、Angela Bu、HER。預售 NT$500 到 12/25 23:59，現場 NT$600。
+title: ATOM 台北電音活動｜Hypnotic Techno、Tech House、Hard Bounce
+description: ATOM 是在台北的電子音樂系列活動，三年 18 場。下一場協辦 Secret Glow Cyber Punk Edition，2027 年 1 月 9 日（六）23:00–05:00，台北。
 url: https://atomtaipei.github.io/zh/
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 ---
 
-# ATOM Vol.18 BLACKOUT
+# Secret Glow Cyber Punk Edition
 
-ATOM Vol.18 BLACKOUT 是 2026 年 12 月 26 日（六）晚上 10 點到凌晨 3 點在台北舉辦的 hypnotic techno event，DJ 有 Mosquito、Migo Lee、Angela Bu、HER。預售票 NT$500 賣到 12 月 25 日 23:59，現場票 NT$600。
+Secret Glow Cyber Punk Edition 在 2027 年 1 月 9 日（六）晚上 11 點到隔天早上 5 點，於台北舉辦。GLOWERA 和 TAIPEI:MIX 主辦，ATOM 協辦，兩個空間、十組 DJ。
 
-燈全部熄掉之後，只剩下聲音。
+兩個空間，投影和燈光佈滿全場。
 
-## INFO 活動資訊
+## 資訊
 
 | | |
 |---|---|
+| 日期 | 2027 年 1 月 9 日（六） |
+| 時間 | 23:00–05:00 |
+| 地點 | 台北 |
+| 音樂 | Indie Dance / Melodic Techno / Bass House / Afro Tech / Amapiano / Techno / Trance |
+| 主辦 | GLOWERA × TAIPEI:MIX |
+| 協辦 | ATOM |
+
+## 陣容
+
+- SAM RITTER
+- SHAWN
+- JULIAN
+- JULIA CHEN
+- SHAW
+- JOEL
+- SHOW PROJECT
+- VIBE
+- DEVOO
+- STATUS KUO
+
+## 上一場
+
+| | |
+|---|---|
+| 活動 | ATOM Vol.18 BLACKOUT |
 | 日期 | 2026 年 12 月 26 日（六） |
-| 時間 | 22:00–03:00 |
-| 地點 | 台北，詳細地點寫在購票表單裡 |
-| 音樂 | Hypnotic Techno |
-| Dress code | ALL BLACK 全黑 |
-| 預售票 | NT$500，賣到 12/25（五）23:59 |
-| 5 人團票 | NT$2,000，跟預售一樣賣到 12/25（五）23:59 |
-| 現場票 | NT$600 |
+| 狀態 | 已結束 |
 
-立即購票: https://www.surveycake.com/s/kQylm
-Listed on Resident Advisor: https://ra.co/events/2615202
-
-## LINEUP 陣容
-
-### 22:00–23:30 MOSQUITO
-Hypnotic / Raw Techno / Hard Groove
-
-偏好又深又厚的低頻、一圈一圈重複的律動，和偏暗、帶點迷幻的音色。比起 Drop 的爆發，更喜歡把細節一層一層疊上去，讓情緒慢慢累積。燈剛熄的那一個半小時，用一條穩定的 groove，把整個房間拉進同一個呼吸。
-
-Instagram: https://www.instagram.com/dj_mosquito.o/
-
-### 23:30–00:30 MIGO LEE
-Techno / Acid / Electro
-
-來自台北，2015 年從 Tech House 起步，一路走進 House、Minimal、Breaks、Techno 和 Hard Techno。層次分明的鼓組和 Hi-Hat，底下是厚實的低頻律動，再帶一點 Acid 和 Electro 的太空感。曾任 CÉ LA VI 台北駐場，台北 B1、Pipe、OMNI 都放過，也上過 Earthfest、Eden Hill；國外到過雪梨 77club 的 CodeSundays、布里斯本 TECHNIQUE、阿德雷德 Subvert、西貢 The Lighthouse 和加拿大 Kinki Lounge。
-
-Instagram: https://www.instagram.com/migodroptop/
-
-### 00:30–01:30 ANGELA BU
-House / Tech House / Techno
-
-DJ，也是 Experience Curator。2020 年十二月在台灣一間地下俱樂部首演，聲音在 House、Tech House 和 Techno 之間移動。2023 年站上 ULTRA Taiwan、S2O 和 CÉ LA VI，這兩年放到北海道、東京、北京、曼谷和吉隆坡。她創立把音樂和身心平衡結合的 Airplane Mode TW，以及 House 活動系列 VIBE BU VIBE，現在是台北洲際酒店 NTD EATERY 的駐場 DJ。
-
-Instagram: https://www.instagram.com/angelaorbu/
-
-### 01:30–02:30 HER
-Hypnotic Techno / Industrial
-
-Her Chen 陳鶴，從刺青走進電子音樂，同時是 DJ、製作人和主辦人。她創立 Higan Bana 彼岸花，今年二月和 Mixmag Asia 合辦 SIGNAL｜NØISE；自己的廠牌赤鶴唱片 Red Crane Records 發行了《Manifestation》和十月的新作《Backlit 逆光》，其中〈亡妃 Wang Fei〉用旗袍和山林霧氣，講台灣女性一路走過來的歷史。Final、The Hook、Pipe 都放過，聲音是催眠 techno 混工業的質地。
-
-Instagram: https://www.instagram.com/her_444_/
+https://atomtaipei.github.io/zh/vol18/
 
 ## 關於 ATOM
 
