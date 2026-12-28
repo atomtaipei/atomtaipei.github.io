@@ -1,13 +1,13 @@
 ---
 title: Secret Glow Cyber Punk Edition | Taipei, Saturday 9 January 2027
-description: Secret Glow Cyber Punk Edition, Saturday 9 January 2027, 23:00–05:00 in Taipei. Organised by GLOWERA and TAIPEI:MIX with ATOM as co-organiser. Two rooms, ten acts.
+description: Secret Glow Cyber Punk Edition, Saturday 9 January 2027, 23:00–05:00 in Taipei. Co-organised by GLOWERA, TAIPEI:MIX and ATOM. Two rooms, ten acts.
 url: https://atomtaipei.github.io/secret-glow/
 last_updated: 2026-12-28
 ---
 
 # Secret Glow Cyber Punk Edition
 
-Secret Glow Cyber Punk Edition takes place in Taipei on Saturday 9 January 2027, from 11 pm to 5 am. It is organised by GLOWERA and TAIPEI:MIX, with ATOM as co-organiser. Two rooms, ten acts.
+Secret Glow Cyber Punk Edition takes place in Taipei on Saturday 9 January 2027, from 11 pm to 5 am. It is co-organised by GLOWERA, TAIPEI:MIX and ATOM. Two rooms, ten acts.
 
 Two rooms, projectors and lights everywhere.
 
@@ -19,8 +19,7 @@ Two rooms, projectors and lights everywhere.
 | Time | 23:00–05:00 |
 | Location | Taipei |
 | Music | Indie Dance / Melodic Techno / Bass House / Afro Tech / Amapiano / Techno / Trance |
-| Organisers | GLOWERA × TAIPEI:MIX |
-| Co-organiser | ATOM |
+| Co-organisers | GLOWERA × TAIPEI:MIX × ATOM |
 
 ## LINEUP
 
