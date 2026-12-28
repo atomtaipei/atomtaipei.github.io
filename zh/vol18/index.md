@@ -1,13 +1,13 @@
 ---
 title: ATOM Vol.18 BLACKOUT｜12.26 台北 Hypnotic Techno
-description: ATOM Vol.18 BLACKOUT，2026 年 12 月 26 日（六）22:00–03:00 在台北。Hypnotic techno event，DJ：Mosquito、Migo Lee、Angela Bu、HER。預售 NT$500 到 12/25 23:59，現場 NT$600。
+description: ATOM Vol.18 BLACKOUT 已結束。2026 年 12 月 26 日（六）22:00–03:00 在台北，hypnotic techno event，公布的陣容是 Mosquito、Migo Lee、Angela Bu、HER。
 url: https://atomtaipei.github.io/zh/vol18/
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 ---
 
 # ATOM Vol.18 BLACKOUT
 
-ATOM Vol.18 BLACKOUT 是 2026 年 12 月 26 日（六）晚上 10 點到凌晨 3 點在台北舉辦的 hypnotic techno event，DJ 有 Mosquito、Migo Lee、Angela Bu、HER。預售票 NT$500 賣到 12 月 25 日 23:59，現場票 NT$600。
+ATOM Vol.18 BLACKOUT 已經結束。這場 hypnotic techno event 在 2026 年 12 月 26 日（六）晚上 10 點到凌晨 3 點於台北舉辦，公布的陣容是 Mosquito、Migo Lee、Angela Bu、HER。
 
 燈全部熄掉之後，只剩下聲音。
 
@@ -15,17 +15,27 @@ ATOM Vol.18 BLACKOUT 是 2026 年 12 月 26 日（六）晚上 10 點到凌晨 3
 
 | | |
 |---|---|
+| 狀態 | 已結束 |
 | 日期 | 2026 年 12 月 26 日（六） |
 | 時間 | 22:00–03:00 |
-| 地點 | 台北，詳細地點寫在購票表單裡 |
+| 地點 | 台北 |
 | 音樂 | Hypnotic Techno |
 | Dress code | ALL BLACK 全黑 |
-| 預售票 | NT$500，賣到 12/25（五）23:59 |
-| 5 人團票 | NT$2,000，跟預售一樣賣到 12/25（五）23:59 |
-| 現場票 | NT$600 |
 
-立即購票: https://www.surveycake.com/s/kQylm
 Listed on Resident Advisor: https://ra.co/events/2615202
+
+## 近期協辦
+
+| | |
+|---|---|
+| 活動 | Secret Glow Cyber Punk Edition |
+| 日期 | 2027 年 1 月 9 日（六） |
+| 時間 | 23:00–05:00 |
+| 地點 | 台北 |
+| 主辦 | GLOWERA × TAIPEI:MIX |
+| 協辦 | ATOM |
+
+https://atomtaipei.github.io/zh/secret-glow/
 
 ## LINEUP 陣容
 
