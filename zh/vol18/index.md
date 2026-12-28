@@ -24,7 +24,7 @@ ATOM Vol.18 BLACKOUT 已經結束。這場 hypnotic techno event 在 2026 年 12
 
 Listed on Resident Advisor: https://ra.co/events/2615202
 
-## 近期協辦
+## 近期共同主辦
 
 | | |
 |---|---|
@@ -32,8 +32,7 @@ Listed on Resident Advisor: https://ra.co/events/2615202
 | 日期 | 2027 年 1 月 9 日（六） |
 | 時間 | 23:00–05:00 |
 | 地點 | 台北 |
-| 主辦 | GLOWERA × TAIPEI:MIX |
-| 協辦 | ATOM |
+| 共同主辦 | GLOWERA × TAIPEI:MIX × ATOM |
 
 https://atomtaipei.github.io/zh/secret-glow/
 
