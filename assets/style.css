@@ -633,3 +633,27 @@ html.js .lu .bio + .bio { margin-top: 0; }
   html .sg-dj li { font-size: clamp(15px, 2.1vw, 22px); padding: 7px 0; }
   html .sg .lu-stage { width: min(100cqw, calc(100cqh * .8)); }
 }
+
+/* Secret Glow tickets: price list in INFO, price + button beside the poster on computers */
+[hidden] { display: none !important; }
+#tickets { scroll-margin-top: 72px; }
+.tk-list { list-style: none; margin: 0; padding: 0; }
+.tk-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; align-items: baseline; border-top: 1px solid #1f1f1f; padding: 11px 0; }
+.tk-n { font-weight: 700; font-size: 16px; }
+.tk-p { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 24px; font-weight: 800; white-space: nowrap; }
+.tk-w { font-size: 13px; color: var(--muted); }
+.tk-list .off .tk-n, .tk-list .off .tk-p, .tk-list .off .tk-w { color: #5a5a5a; }
+.tk-list .off .tk-p { text-decoration: line-through; text-decoration-thickness: 1px; }
+.tk-list .off .tk-end { display: inline-block; }
+.k-2 { margin-top: 32px; }
+.sg-buy { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 0 0 28px; padding: 16px 20px; border: 1px solid var(--line); }
+.sg-buy .tix { margin: 0; color: var(--muted); }
+.sg-buy .tk-pre b { font-size: 24px; font-weight: 800; }
+.sg-buy .tk-door b { color: #cfcfcf; font-weight: 600; font-size: 15px; }
+.sg-buy .btn { flex: 0 0 auto; white-space: nowrap; }
+html.presale-over .sg-buy .tk-door { order: -1; }
+html.presale-over .sg-buy .tk-door b { font-size: 20px; color: var(--fg); }
+html.presale-over .sg-buy .tk-pre b { font-size: 15px; }
+@media (max-width: 1100px) { .sg-buy { flex-wrap: wrap; } }
+@media (max-width: 860px) { .sg-buy { display: none; } }
+@media (min-width: 600px) and (max-width: 1024px) and (min-aspect-ratio: 5/4) and (min-height: 340px) { html .sg-buy { display: none; } }
