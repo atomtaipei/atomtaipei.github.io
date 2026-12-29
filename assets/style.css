@@ -23,7 +23,7 @@ img { display: block; }
 .rail { position: fixed; left: 0; top: 0; bottom: 0; width: var(--rail); border-right: 1px solid var(--line); background: #000; z-index: 10; }
 .rail-home { position: absolute; top: 26px; left: 15px; }
 .rail-home img { width: 48px; height: 48px; }
-.rail .v { position: absolute; left: 39px; width: 260px; margin-left: -130px; text-align: center; transform: rotate(-90deg);
+.rail .v { position: absolute; left: 39px; width: max-content; text-align: center; transform: translateX(-50%) rotate(-90deg);
   font-family: var(--mono); font-size: 14px; font-weight: 700; letter-spacing: .2em; text-decoration: none; white-space: nowrap; }
 .rail .v-tix { top: 28%; color: var(--red-hi); }
 .rail .v-lang { top: 52%; color: var(--muted); font-weight: 400; }
