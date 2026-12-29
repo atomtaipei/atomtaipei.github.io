@@ -2,7 +2,7 @@
 title: ATOM 台北電音活動｜Hypnotic Techno、Tech House、Hard Bounce
 description: ATOM 是在台北的電子音樂系列活動，三年 18 場。下一場共同主辦 Secret Glow Cyber Punk Edition，2027 年 1 月 9 日（六）23:00–05:00，台北。
 url: https://atomtaipei.github.io/zh/
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 ---
 
 # Secret Glow Cyber Punk Edition
@@ -10,6 +10,17 @@ last_updated: 2026-12-28
 Secret Glow Cyber Punk Edition 在 2027 年 1 月 9 日（六）晚上 11 點到隔天早上 5 點，於台北舉辦。GLOWERA、TAIPEI:MIX、ATOM 共同主辦，兩個空間、十組 DJ。
 
 兩個空間，投影和燈光佈滿全場。
+
+## 票價
+
+| 票種 | 票價 | 販售時間 |
+|---|---|---|
+| 第二波預售（限量 100 張） | NT$550 | 賣到 1/4（一）23:59 |
+| 第三波預售（限量 150 張） | NT$650 | 1/5（二）00:00 到 1/7（四）23:59 |
+| 現場票，半夜 12 點前 | NT$700 | 活動當晚 |
+| 現場票，半夜 12 點後 | NT$800 | 活動當晚 |
+
+KKTIX 購票：https://taipeimix.kktix.cc/events/11cbdb7b
 
 ## 資訊
 
