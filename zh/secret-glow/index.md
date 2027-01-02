@@ -38,7 +38,7 @@ KKTIX 購票：https://taipeimix.kktix.cc/events/11cbdb7b
 - SHAWN
 - JULIAN
 - JULIA CHEN
-- SHAW
+- SHOU
 - JOEL
 - SHOW PROJECT
 - VIBE
